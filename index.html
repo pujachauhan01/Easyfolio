@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easyfolio</title>
+    <link rel="stylesheet" href="   css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+<header class="nav-menu">
+        <div class="container">
+            <div class="main-header">
+                <a href="#">
+                    <h1>EasyFolio</h1>
+                </a>
+                <nav class="nav-link">
+                <div class="cross-icon"><i class="fa-solid fa-xmark"></i></div>
+
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Resume</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Dropdown</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>   
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div> 
+                <div class="hamburg-menu"><i class="fa-solid fa-bars"></i></div>
+
+            </div>
+        </div>     
+</header>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $(".hamburg-menu").click (function(){
+            $('body').addClass("togglemenu")
+        });
+
+         $(".cross-icon").click (function(){
+            $('body').removeClass("togglemenu")
+        });
+    });
+</script>
+</body>
+
+</html>
